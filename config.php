@@ -39,6 +39,7 @@ $formats = [
     'htmlmixed' => 'HTML',
     'javascript' => 'JavaScript',
     'json' => 'JSON',
+    'markdown' => 'Markdown',
     'php' => 'PHP',
     'python' => 'Python',
     'sql' => 'SQL',

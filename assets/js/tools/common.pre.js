@@ -41,6 +41,9 @@ function selectToCMMode(mode)
         case 'cpp':
             mode = 'text/x-objectivec';
             break;
+        case 'markdown':
+            mode = 'markdown';
+            break;
     }
     
     return mode;
@@ -60,6 +63,9 @@ function selectToAutoMode(mode)
             break;
         case 'text/x-objectivec':
             mode = 'clike';
+            break;
+        case 'markdown':
+            mode = 'markdown';
             break;
     }
     
